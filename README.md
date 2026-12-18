@@ -29,6 +29,7 @@
 | 3강 | [캐시 적중률이 높으면 얼마나 빨라질까?](01-computer-architecture/03-cache.md) | 적중과 미스, 평균 접근 시간 |
 | 4강 | [왜 요청하지 않은 데이터까지 가져올까?](01-computer-architecture/04-locality.md) | 시간 지역성, 공간 지역성, 캐시 라인 |
 | 5강 | [캐시가 가득 차면 어떤 라인을 내보낼까?](01-computer-architecture/05-replacement.md) | FIFO, LRU, LFU, Random |
-| 6강 도입 | [수정한 값을 언제 하위 메모리에 기록할까?](01-computer-architecture/06-write-policy.md) | Write-through와 Write-back |
+| 6강 | [수정한 값을 언제 하위 메모리에 기록할까?](01-computer-architecture/06-write-policy.md) | Write-through, Write-back, Dirty Bit |
+| 7강 | [다른 코어가 값을 바꾸면 어떻게 알까?](01-computer-architecture/07-coherence.md) | 캐시 일관성, 무효화, Valid Bit, 코어 간 데이터 전달 |
 
-**다음 질문** · 캐시의 값을 수정할 때마다 RAM에도 기록하면 어떤 장점과 단점이 있을까?
+**다음 진도** · 8강 비트와 바이트, 이진수
