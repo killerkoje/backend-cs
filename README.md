@@ -28,5 +28,7 @@
 | 2강 | [왜 저장 공간을 여러 계층으로 나눌까?](01-computer-architecture/02-memory.md) | 레지스터, 캐시, RAM, SSD |
 | 3강 | [캐시 적중률이 높으면 얼마나 빨라질까?](01-computer-architecture/03-cache.md) | 적중과 미스, 평균 접근 시간 |
 | 4강 | [왜 요청하지 않은 데이터까지 가져올까?](01-computer-architecture/04-locality.md) | 시간 지역성, 공간 지역성, 캐시 라인 |
+| 5강 | [캐시가 가득 차면 어떤 라인을 내보낼까?](01-computer-architecture/05-replacement.md) | FIFO, LRU, LFU, Random |
+| 6강 도입 | [수정한 값을 언제 하위 메모리에 기록할까?](01-computer-architecture/06-write-policy.md) | Write-through와 Write-back |
 
-**다음 질문** · 캐시가 꽉 찼을 때 새 데이터를 넣으려면 어떤 데이터를 내보내야 할까?
+**다음 질문** · 캐시의 값을 수정할 때마다 RAM에도 기록하면 어떤 장점과 단점이 있을까?
