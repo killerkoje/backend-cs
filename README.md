@@ -28,7 +28,7 @@
 | [PART 1 · CPU와 메모리](01-computer-architecture/part-1-cpu/README.md) | 1~2강, 9강 · 코어, 메모리 계층, 클럭과 IPC | Q1~4 · 첫 채점 11.5/20 |
 | [PART 2 · CPU 캐시](01-computer-architecture/part-2-cache/README.md) | 3~7강 · 지역성, 교체, 쓰기, 일관성 | Q5~9 · 첫 채점 15.5/25 |
 | [PART 3 · 네트워크 및 용량 산정](01-computer-architecture/part-3-capacity/README.md) | 8강 · 비트와 바이트, 대역폭, 저장 용량 | Q10~12 · 다음 풀이, 20점 |
-| [PART 4 · 인터럽트와 DMA](01-computer-architecture/part-4-io/README.md) | 10~11강 · 폴링, 인터럽트, 데이터 전송 | Q13~14 · 미응시, 15점 |
+| [PART 4 · 인터럽트와 DMA](01-computer-architecture/part-4-io/README.md) | 10~11강 · 폴링, 인터럽트, 리눅스 NAPI, DMA 데이터 전송 | Q13~14 · 미응시, 15점 |
 | [PART 5 · 실무 아키텍처](01-computer-architecture/part-5-design/README.md) | 종합 적용 · 병목 분석과 설계 선택 | Q15 · 미응시, 20점 |
 
 **다음 학습** · [PART 3 문제 풀기](01-computer-architecture/part-3-capacity/test.md) → PART 4~5 → 취약 개념 복습과 종합 실습 → 운영체제
