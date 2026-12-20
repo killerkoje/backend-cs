@@ -29,7 +29,7 @@ CPU는 명령어를 읽고, 뜻을 해석하고, 실행한다. 이 과정을 인
 저장소 최상위 폴더에서 실행한다.
 
 ```sh
-node 01-computer-architecture/cpu.js
+node 01-computer-architecture/part-1-cpu/cpu.js
 ```
 
 먼저 마지막 STORE 명령을 주석 처리하고 실행해 보자. 이어서 STORE를 복원하고 그 직전에 ADD 명령을 한 번 더 넣어 보자. 매번 실행 전에 A, B, RAM의 최종 상태를 예상해 본다.

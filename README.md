@@ -4,7 +4,7 @@
 
 ## 학습 순서
 
-1. 컴퓨터 구조 · [01. CPU는 덧셈을 어떻게 할까?](01-computer-architecture/01-cpu.md)
+1. 컴퓨터 구조 · [01. CPU는 덧셈을 어떻게 할까?](01-computer-architecture/part-1-cpu/01-cpu.md)
 2. 운영체제
 3. 동시성과 병렬성
 4. 네트워크
@@ -19,17 +19,18 @@
 
 매 수업은 이론 → 직접 구현 → 실험 → 결과 분석 → 면접 꼬리 질문 순으로 진행한다.
 
-## 컴퓨터 구조 학습 노트
+## 컴퓨터 구조 · 이론 1~11강 및 종합 테스트
 
-| 순서 | 핵심 질문 | 복습할 내용 |
+강의 번호는 학습 순서이고 PART는 종합 테스트 영역이다. 각 폴더의 README에 개념과 문제를 정리했다.
+
+| 영역 | 수업 | 종합 테스트 |
 | --- | --- | --- |
-| 1강 | [CPU는 덧셈을 어떻게 할까?](01-computer-architecture/01-cpu.md) | 명령어 실행과 [CPU 모형 실습](01-computer-architecture/cpu.js) |
-| 1강 보충 | [CPU 100%와 RAM 100%는 어떻게 다를까?](01-computer-architecture/01-cores.md) | 사용률, 코어, 병렬 처리, 프로파일링 |
-| 2강 | [왜 저장 공간을 여러 계층으로 나눌까?](01-computer-architecture/02-memory.md) | 레지스터, 캐시, RAM, SSD |
-| 3강 | [캐시 적중률이 높으면 얼마나 빨라질까?](01-computer-architecture/03-cache.md) | 적중과 미스, 평균 접근 시간 |
-| 4강 | [왜 요청하지 않은 데이터까지 가져올까?](01-computer-architecture/04-locality.md) | 시간 지역성, 공간 지역성, 캐시 라인 |
-| 5강 | [캐시가 가득 차면 어떤 라인을 내보낼까?](01-computer-architecture/05-replacement.md) | FIFO, LRU, LFU, Random |
-| 6강 | [수정한 값을 언제 하위 메모리에 기록할까?](01-computer-architecture/06-write-policy.md) | Write-through, Write-back, Dirty Bit |
-| 7강 | [다른 코어가 값을 바꾸면 어떻게 알까?](01-computer-architecture/07-coherence.md) | 캐시 일관성, 무효화, Valid Bit, 코어 간 데이터 전달 |
+| [PART 1 · CPU와 메모리](01-computer-architecture/part-1-cpu/README.md) | 1~2강, 9강 · 코어, 메모리 계층, 클럭과 IPC | Q1~4 · 첫 채점 11.5/20 |
+| [PART 2 · CPU 캐시](01-computer-architecture/part-2-cache/README.md) | 3~7강 · 지역성, 교체, 쓰기, 일관성 | Q5~9 · 첫 채점 15.5/25 |
+| [PART 3 · 네트워크 및 용량 산정](01-computer-architecture/part-3-capacity/README.md) | 8강 · 비트와 바이트, 대역폭, 저장 용량 | Q10~12 · 다음 풀이, 20점 |
+| [PART 4 · 인터럽트와 DMA](01-computer-architecture/part-4-io/README.md) | 10~11강 · 폴링, 인터럽트, 데이터 전송 | Q13~14 · 미응시, 15점 |
+| [PART 5 · 실무 아키텍처](01-computer-architecture/part-5-design/README.md) | 종합 적용 · 병목 분석과 설계 선택 | Q15 · 미응시, 20점 |
 
-**다음 진도** · 8강 비트와 바이트, 이진수
+**다음 학습** · [PART 3 문제 풀기](01-computer-architecture/part-3-capacity/test.md) → PART 4~5 → 취약 개념 복습과 종합 실습 → 운영체제
+
+백엔드 설계에 필요한 원리를 우선한다. 각 설계 선택에 대해 필요한 이유, 동작 방식, 적용 조건, 비용을 설명하고 AI가 제안한 수치와 가정을 직접 검산한다.
