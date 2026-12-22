@@ -5,7 +5,7 @@
 ## 학습 순서
 
 1. 컴퓨터 구조 · [01. CPU는 덧셈을 어떻게 할까?](01-computer-architecture/part-1-cpu/01-cpu.md)
-2. 운영체제
+2. [운영체제 · 1~13강](02-operating-system/README.md)
 3. 동시성과 병렬성
 4. 네트워크
 5. Node.js 런타임
@@ -27,10 +27,21 @@
 | --- | --- | --- |
 | [PART 1 · CPU와 메모리](01-computer-architecture/part-1-cpu/README.md) | 1~2강, 9강 · 코어, 메모리 계층, 클럭과 IPC | Q1~4 · 첫 채점 11.5/20 |
 | [PART 2 · CPU 캐시](01-computer-architecture/part-2-cache/README.md) | 3~7강 · 지역성, 교체, 쓰기, 일관성 | Q5~9 · 첫 채점 15.5/25 |
-| [PART 3 · 네트워크 및 용량 산정](01-computer-architecture/part-3-capacity/README.md) | 8강 · 비트와 바이트, 대역폭, 저장 용량 | Q10~12 · 다음 풀이, 20점 |
-| [PART 4 · 인터럽트와 DMA](01-computer-architecture/part-4-io/README.md) | 10~11강 · 폴링, 인터럽트, 리눅스 NAPI, DMA 데이터 전송 | Q13~14 · 미응시, 15점 |
-| [PART 5 · 실무 아키텍처](01-computer-architecture/part-5-design/README.md) | 종합 적용 · 병목 분석과 설계 선택 | Q15 · 미응시, 20점 |
+| [PART 3 · 네트워크 및 용량 산정](01-computer-architecture/part-3-capacity/README.md) | 8강 · 비트와 바이트, 대역폭, 저장 용량 | Q10~12 · 13.5/20 |
+| [PART 4 · 인터럽트와 DMA](01-computer-architecture/part-4-io/README.md) | 10~11강 · 폴링, 인터럽트, 리눅스 NAPI, DMA 데이터 전송 | Q13~14 · 10.5/15 |
+| [PART 5 · 실무 아키텍처](01-computer-architecture/part-5-design/README.md) | 종합 적용 · 병목 분석과 설계 선택 | Q15 · 13.5/20 |
 
-**다음 학습** · [PART 3 문제 풀기](01-computer-architecture/part-3-capacity/test.md) → PART 4~5 → 취약 개념 복습과 종합 실습 → 운영체제
+[종합 테스트 결과 및 실습 4개](01-computer-architecture/review.md) · 기록 점수 64.5/100
+
+## 운영체제 · 이론 1~13강 완료
+
+| 영역 | 학습 내용 |
+| --- | --- |
+| [PART 1 · 실행과 스케줄링](02-operating-system/part-1-process/README.md) | 1~5강 · 커널, 프로세스, 스레드, 컨텍스트 스위칭, 스케줄링 |
+| [PART 2 · 메모리 관리](02-operating-system/part-2-memory/README.md) | 6~8강 · 스택과 힙, GC, 가상 메모리, 페이징과 스왑 |
+| [PART 3 · 입출력](02-operating-system/part-3-io/README.md) | 9~12강 · 시스템 콜, FD, 블로킹, I/O 다중화와 libuv |
+| [PART 4 · 프로세스 간 통신](02-operating-system/part-4-ipc/README.md) | 13강 · IPC, 소켓, 공유 메모리, 메시지 큐 |
+
+**다음 학습** · 운영체제 종합 테스트 → 종합 실습 → 동시성과 병렬성
 
 백엔드 설계에 필요한 원리를 우선한다. 각 설계 선택에 대해 필요한 이유, 동작 방식, 적용 조건, 비용을 설명하고 AI가 제안한 수치와 가정을 직접 검산한다.
