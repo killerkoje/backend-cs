@@ -42,6 +42,6 @@
 | [PART 3 · 입출력](02-operating-system/part-3-io/README.md) | 9~12강 · 시스템 콜, FD, 블로킹, I/O 다중화와 libuv |
 | [PART 4 · 프로세스 간 통신](02-operating-system/part-4-ipc/README.md) | 13강 · IPC, 소켓, 공유 메모리, 메시지 큐 |
 
-**다음 학습** · 운영체제 종합 테스트 → 종합 실습 → 동시성과 병렬성
+[운영체제 종합 테스트와 실습 4개 완료](02-operating-system/README.md) · 다음 학습은 동시성과 병렬성
 
 백엔드 설계에 필요한 원리를 우선한다. 각 설계 선택에 대해 필요한 이유, 동작 방식, 적용 조건, 비용을 설명하고 AI가 제안한 수치와 가정을 직접 검산한다.
