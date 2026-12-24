@@ -6,7 +6,7 @@
 
 1. 컴퓨터 구조 · [01. CPU는 덧셈을 어떻게 할까?](01-computer-architecture/part-1-cpu/01-cpu.md)
 2. [운영체제 · 1~13강](02-operating-system/README.md)
-3. 동시성과 병렬성
+3. [동시성과 병렬성 · 1~9강](03-concurrency/README.md)
 4. 네트워크
 5. Node.js 런타임
 6. 자료구조와 알고리즘
@@ -42,6 +42,17 @@
 | [PART 3 · 입출력](02-operating-system/part-3-io/README.md) | 9~12강 · 시스템 콜, FD, 블로킹, I/O 다중화와 libuv |
 | [PART 4 · 프로세스 간 통신](02-operating-system/part-4-ipc/README.md) | 13강 · IPC, 소켓, 공유 메모리, 메시지 큐 |
 
-[운영체제 종합 테스트와 실습 4개 완료](02-operating-system/README.md) · 다음 학습은 동시성과 병렬성
+[운영체제 종합 테스트와 실습 4개 완료](02-operating-system/README.md)
+
+## 동시성과 병렬성 · 1~9강 완료
+
+| 영역 | 학습 내용 |
+| --- | --- |
+| [PART 1 · 동시 실행과 재고](03-concurrency/part-1-basics/README.md) | 1~2강 · 동시성, 병렬성, 경쟁 상태, 원자적 UPDATE |
+| [PART 2 · 잠금과 허용량](03-concurrency/part-2-locks/README.md) | 3~6강 · Mutex, 분산 락, 세마포어, 데드락, 낙관적·비관적 락 |
+| [PART 3 · 비동기 실행과 풀](03-concurrency/part-3-runtime/README.md) | 7~8강 · 이벤트 루프, Worker Thread, DB 연결 예산 |
+| [PART 4 · 중복 요청 방지](03-concurrency/part-4-idempotency/README.md) | 9강 · 멱등성 키, 처리 상태와 재시도 |
+
+**다음 학습** · 10강 실무 동시성 제어 전략 선택 → 종합 테스트와 실습
 
 백엔드 설계에 필요한 원리를 우선한다. 각 설계 선택에 대해 필요한 이유, 동작 방식, 적용 조건, 비용을 설명하고 AI가 제안한 수치와 가정을 직접 검산한다.
