@@ -2,7 +2,7 @@
 
 ![두 서버에서 같은 TCP 포트 번호를 쓰는 경우](images/network.png)
 
-14강 중 5강까지 학습했다. 다음은 6강 HTTP와 HTTPS다.
+14강 중 7강까지 학습했다. 다음은 8강 HTTP/1.1, HTTP/2, HTTP/3이다.
 
 | 강의 | 핵심 질문 |
 | --- | --- |
@@ -11,5 +11,7 @@
 | [3강 · TCP와 UDP](part-3-transport/README.md) | 앞선 데이터가 유실되면 다음 데이터를 읽을 수 있을까? |
 | [4강 · 연결 수립과 종료](part-4-handshake/README.md) | API 요청 100번에 TCP 연결은 몇 개 필요할까? |
 | [5강 · DNS와 TTL](part-5-dns/README.md) | 서버 IP를 바꿔도 기존 서버에 요청이 오는 이유는? |
+| [6강 · HTTP와 HTTPS](part-6-https/README.md) | 로드밸런서가 TLS를 종료하면 내부 통신은 어떻게 보호할까? |
+| [7강 · HTTP 메서드와 상태 코드](part-7-http-api/README.md) | 결제 요청에 504가 돌아왔을 때 다시 시도해도 될까? |
 
 [전체 학습 목차](../README.md)

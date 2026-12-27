@@ -41,4 +41,4 @@ Route 53에서 ALB로 연결하는 Alias 레코드를 쓰면 서버를 증설할
 | 권한 서버가 반환하는 것은? | 하위 도메인 목록 | 이 예시에서는 shop.company.net의 A 레코드다. |
 | 설정 변경 5분 뒤인 14시 20분에 어떤 IP를 받을까? | 신규 IP | 기존 IP다. 캐시를 저장한 시각부터 20분을 센다. |
 
-[챕터 목차](../README.md) · 다음은 6강 HTTP와 HTTPS
+[챕터 목차](../README.md) · [6강 · HTTP와 HTTPS](../part-6-https/README.md)
