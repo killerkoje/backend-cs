@@ -1,13 +1,15 @@
 # 백엔드 CS 학습 기록
 
+![예매 요청 한 건으로 보는 백엔드 구조](images/overview.png)
+
 요청 한 건이 컴퓨터 안에서 어떻게 실행되는지부터 시작해 시스템 설계의 근거를 설명하는 연습을 한다.
 
 ## 학습 순서
 
-1. 컴퓨터 구조 · [01. CPU는 덧셈을 어떻게 할까?](01-computer-architecture/part-1-cpu/01-cpu.md)
+1. [컴퓨터 구조](01-computer-architecture/README.md) · [01. CPU는 덧셈을 어떻게 할까?](01-computer-architecture/part-1-cpu/01-cpu.md)
 2. [운영체제 · 1~13강](02-operating-system/README.md)
-3. [동시성과 병렬성 · 1~9강](03-concurrency/README.md)
-4. 네트워크
+3. [동시성과 병렬성 · 1~10강](03-concurrency/README.md)
+4. [네트워크 · 1강](04-network/README.md)
 5. Node.js 런타임
 6. 자료구조와 알고리즘
 7. 데이터베이스
@@ -44,7 +46,7 @@
 
 [운영체제 종합 테스트와 실습 4개 완료](02-operating-system/README.md)
 
-## 동시성과 병렬성 · 1~9강 완료
+## 동시성과 병렬성 · 1~10강 완료
 
 | 영역 | 학습 내용 |
 | --- | --- |
@@ -53,6 +55,10 @@
 | [PART 3 · 비동기 실행과 풀](03-concurrency/part-3-runtime/README.md) | 7~8강 · 이벤트 루프, Worker Thread, DB 연결 예산 |
 | [PART 4 · 중복 요청 방지](03-concurrency/part-4-idempotency/README.md) | 9강 · 멱등성 키, 처리 상태와 재시도 |
 
-**다음 학습** · 10강 실무 동시성 제어 전략 선택 → 종합 테스트와 실습
+[10강 · 쿠폰 발급과 예매 설계 실습, 종합 테스트 복습](03-concurrency/README.md)
+
+## 네트워크 · 1강 개념 학습
+
+[IP와 Port, Node.js 프로세스의 FD와 소켓](04-network/part-1-ip-port/README.md) · 다음은 1강 이해도 확인
 
 백엔드 설계에 필요한 원리를 우선한다. 각 설계 선택에 대해 필요한 이유, 동작 방식, 적용 조건, 비용을 설명하고 AI가 제안한 수치와 가정을 직접 검산한다.

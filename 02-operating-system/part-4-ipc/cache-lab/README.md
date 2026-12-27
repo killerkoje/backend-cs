@@ -1,5 +1,7 @@
 # 실습 04 · Cache-Aside
 
+![같은 상품을 순차적으로 1,000번 읽으면?](images/cache-aside.png)
+
 Node.js 20, npm, PostgreSQL의 initdb와 pg_ctl, redis-server가 PATH에 있는 환경에서 일반 사용자로 실행한다. macOS 또는 Linux에서 이 디렉터리로 이동한 뒤 실행한다.
 
 ```sh

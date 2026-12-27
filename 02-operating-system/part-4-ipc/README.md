@@ -1,5 +1,7 @@
 # PART 4 · 13강 프로세스 간 통신(IPC)
 
+![독립적인 프로세스가 주문과 알림을 공유하는 방법](images/ipc.png)
+
 프로세스는 기본적으로 독립된 주소 공간을 갖는다. Node.js가 PostgreSQL에 저장된 주문을 조회하려면 서로 약속한 방식으로 요청과 결과를 전달해야 한다. 이런 프로세스 간 통신을 IPC라고 부른다. 여기서 IPC는 Inter-Process Communication을 뜻한다. CPU 성능 단원의 IPC는 Instructions Per Cycle이다.
 
 ## 통신 방식을 고르는 기준

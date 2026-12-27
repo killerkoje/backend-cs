@@ -1,5 +1,7 @@
 # PART 1 · CPU와 메모리
 
+![CPU가 가격을 더할 때 사용하는 저장 공간](images/cpu.png)
+
 - [1강 · CPU와 명령어 실행](01-cpu.md) · [JavaScript CPU 모형](cpu.js)
 - [1강 보충 · 코어, 사용률, 병렬 처리와 프로파일링](01-cores.md)
 - [2강 · 메모리 계층 구조](02-memory.md)
