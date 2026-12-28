@@ -80,4 +80,4 @@ RTT는 상대와 데이터를 한 번 왕복하는 시간이다. DNS, 재개 연
 | RTT 200ms에서 최초 요청까지 얼마나 걸릴까? | 복습 후 400ms, 200ms | HTTP/2는 2 RTT, HTTP/3는 1 RTT로 이 조건에서 준비 시간을 50% 단축한다. |
 | DB 조회가 느리면 커넥션 풀부터 늘릴까? | 처음에는 풀을 고려했고 이후 쿼리와 인덱스를 확인했다. | 연결 확보와 SQL 실행을 나눠 측정한 뒤 병목에 맞게 조정한다. |
 
-[7강 · HTTP 메서드와 상태 코드](../part-7-http-api/README.md) · [챕터 목차](../README.md) · 다음은 9강 Keep-Alive와 커넥션 재사용
+[7강 · HTTP 메서드와 상태 코드](../part-7-http-api/README.md) · [챕터 목차](../README.md) · [9강 · Keep-Alive와 커넥션 재사용](../part-9-keep-alive/README.md)

@@ -2,7 +2,7 @@
 
 ![두 서버에서 같은 TCP 포트 번호를 쓰는 경우](images/network.png)
 
-14강 중 8강까지 학습했다. 다음은 9강 Keep-Alive와 커넥션 재사용이다.
+14강 중 9강까지 학습했다. 다음은 10강 프록시와 리버스 프록시이다.
 
 | 강의 | 핵심 질문 |
 | --- | --- |
@@ -14,5 +14,6 @@
 | [6강 · HTTP와 HTTPS](part-6-https/README.md) | 로드밸런서가 TLS를 종료하면 내부 통신은 어떻게 보호할까? |
 | [7강 · HTTP 메서드와 상태 코드](part-7-http-api/README.md) | 결제 요청에 504가 돌아왔을 때 다시 시도해도 될까? |
 | [8강 · HTTP 버전과 QUIC](part-8-http-versions/README.md) | 한 응답이 유실되면 다른 요청도 기다려야 할까? |
+| [9강 · Keep-Alive와 커넥션 재사용](part-9-keep-alive/README.md) | 유휴 연결을 언제 닫아야 자원 고갈과 재연결 비용을 줄일 수 있을까? |
 
 [전체 학습 목차](../README.md)
