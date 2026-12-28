@@ -2,7 +2,7 @@
 
 ![두 서버에서 같은 TCP 포트 번호를 쓰는 경우](images/network.png)
 
-14강 중 7강까지 학습했다. 다음은 8강 HTTP/1.1, HTTP/2, HTTP/3이다.
+14강 중 8강까지 학습했다. 다음은 9강 Keep-Alive와 커넥션 재사용이다.
 
 | 강의 | 핵심 질문 |
 | --- | --- |
@@ -13,5 +13,6 @@
 | [5강 · DNS와 TTL](part-5-dns/README.md) | 서버 IP를 바꿔도 기존 서버에 요청이 오는 이유는? |
 | [6강 · HTTP와 HTTPS](part-6-https/README.md) | 로드밸런서가 TLS를 종료하면 내부 통신은 어떻게 보호할까? |
 | [7강 · HTTP 메서드와 상태 코드](part-7-http-api/README.md) | 결제 요청에 504가 돌아왔을 때 다시 시도해도 될까? |
+| [8강 · HTTP 버전과 QUIC](part-8-http-versions/README.md) | 한 응답이 유실되면 다른 요청도 기다려야 할까? |
 
 [전체 학습 목차](../README.md)

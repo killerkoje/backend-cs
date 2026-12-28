@@ -83,4 +83,4 @@ while (true) {
 | 504는 DB 접속 시간이 초과됐다는 뜻일까? | DB 접속 시간 초과 | 게이트웨이가 상위 서버의 응답을 제때 받지 못했다. 외부 결제 지연도 원인이 된다. |
 | 한 요청이 await에서 기다리면 다음 시도는? | 첫 번째 요청이 끝나야 다음 시도가 가능 | 같은 반복문에서는 맞다. 이벤트 루프는 그동안 다른 요청을 처리할 수 있고, 사용자마다 프로세스가 생성되지는 않는다. |
 
-[6강 · HTTPS](../part-6-https/README.md) · [챕터 목차](../README.md) · 다음은 8강 HTTP/1.1, HTTP/2, HTTP/3
+[6강 · HTTPS](../part-6-https/README.md) · [챕터 목차](../README.md) · [8강 · HTTP 버전과 QUIC](../part-8-http-versions/README.md)
