@@ -9,7 +9,7 @@
 1. [컴퓨터 구조](01-computer-architecture/README.md) · [01. CPU는 덧셈을 어떻게 할까?](01-computer-architecture/part-1-cpu/01-cpu.md)
 2. [운영체제 · 1~13강](02-operating-system/README.md)
 3. [동시성과 병렬성 · 1~10강](03-concurrency/README.md)
-4. [네트워크 · 1~9강](04-network/README.md)
+4. [네트워크 · 1~10강](04-network/README.md)
 5. Node.js 런타임
 6. 자료구조와 알고리즘
 7. 데이터베이스
@@ -57,8 +57,8 @@
 
 [10강 · 쿠폰 발급과 예매 설계 실습, 종합 테스트 복습](03-concurrency/README.md)
 
-## 네트워크 · 1~9강 완료
+## 네트워크 · 1~10강 완료
 
-[네트워크 강의별 목차와 복습](04-network/README.md) · 다음은 10강 프록시와 리버스 프록시
+[네트워크 강의별 목차와 복습](04-network/README.md) · 다음은 11강 L4·L7 로드밸런싱
 
 백엔드 설계에 필요한 원리를 우선한다. 각 설계 선택에 대해 필요한 이유, 동작 방식, 적용 조건, 비용을 설명하고 AI가 제안한 수치와 가정을 직접 검산한다.

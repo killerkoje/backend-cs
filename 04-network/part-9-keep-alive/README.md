@@ -77,4 +77,4 @@ HTTP 리버스 프록시를 거치면 클라이언트와 로드밸런서 사이�
 
 미국에서 기존 연결을 재사용할 수 있는 요청은 360ms를 절약할 수 있다. 유휴 제한을 30초 등으로 시험하면서 FD와 RAM 여유를 확인한다. 그다음 신규 연결 비용이 크면 HTTP/3, 거리로 인한 왕복 지연이 크면 CDN이나 가까운 리전을 검토한다.
 
-[8강 · HTTP 버전과 QUIC](../part-8-http-versions/README.md) · [챕터 목차](../README.md) · 다음은 10강 프록시와 리버스 프록시
+[8강 · HTTP 버전과 QUIC](../part-8-http-versions/README.md) · [챕터 목차](../README.md) · [10강 · 프록시와 리버스 프록시](../part-10-proxy/README.md)
