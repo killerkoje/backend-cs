@@ -68,4 +68,4 @@ Nginx가 각 서비스 대신 요청을 받아 전달하는 역할이 **리버�
 | Nginx 99%, Node.js 세 대가 약 20%라면? | 백엔드 부하 분산 오류 | 요청이 집중되는 Nginx부터 조사한다. 여러 Nginx를 두면 앞단에서 요청을 분산할 방법도 필요하다. |
 | Nginx 여러 대에 Elastic IP로 부하를 분산할 수 있을까? | Elastic IP로 도메인 고정 | Route 53은 서비스 이름을 ALB에 연결하고 ALB가 정상 대상에 요청을 분배한다. |
 
-[9강 · Keep-Alive](../part-9-keep-alive/README.md) · [챕터 목차](../README.md) · 다음은 11강 L4·L7 로드밸런싱
+[9강 · Keep-Alive](../part-9-keep-alive/README.md) · [챕터 목차](../README.md) · [11강 · L4·L7 로드밸런싱](../part-11-load-balancing/README.md)

@@ -2,7 +2,7 @@
 
 ![두 서버에서 같은 TCP 포트 번호를 쓰는 경우](images/network.png)
 
-14강 중 10강까지 학습했다. 다음은 11강 L4·L7 로드밸런싱이다.
+14강 중 11강까지 학습했다. 다음은 12강 WebSocket, SSE, Polling이다.
 
 | 강의 | 핵심 질문 |
 | --- | --- |
@@ -16,5 +16,6 @@
 | [8강 · HTTP 버전과 QUIC](part-8-http-versions/README.md) | 한 응답이 유실되면 다른 요청도 기다려야 할까? |
 | [9강 · Keep-Alive와 커넥션 재사용](part-9-keep-alive/README.md) | 유휴 연결을 언제 닫아야 자원 고갈과 재연결 비용을 줄일 수 있을까? |
 | [10강 · 프록시와 리버스 프록시](part-10-proxy/README.md) | 외부 요청과 PG사 호출은 각각 어디에서 관리할까? |
+| [11강 · L4·L7 로드밸런싱](part-11-load-balancing/README.md) | TCP 연결을 균등하게 분산해도 서버별 부하가 다른 이유는? |
 
 [전체 학습 목차](../README.md)
