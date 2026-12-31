@@ -10,7 +10,7 @@
 2. [운영체제 · 1~13강](02-operating-system/README.md)
 3. [동시성과 병렬성 · 1~10강](03-concurrency/README.md)
 4. [네트워크 · 1~14강 완료](04-network/README.md)
-5. Node.js 런타임
+5. [Node.js 런타임 · 1강 이론 완료](05-nodejs-runtime/README.md)
 6. 자료구조와 알고리즘
 7. 데이터베이스
 8. 성능 공학
@@ -62,3 +62,7 @@
 [네트워크 강의별 목차와 복습](04-network/README.md) · [14강 장애 분석 6문제와 복습](04-network/part-14-architecture/README.md)
 
 백엔드 설계에 필요한 원리를 우선한다. 각 설계 선택에 대해 필요한 이유, 동작 방식, 적용 조건, 비용을 설명하고 AI가 제안한 수치와 가정을 직접 검산한다.
+
+## Node.js 런타임 · 1강 이론 완료
+
+[1강 · DB 요청 100건으로 보는 비동기 처리](05-nodejs-runtime/part-1-runtime/README.md) · 다음 순서는 직접 구현, 실험, 결과 분석, 면접 질문이다.
