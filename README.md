@@ -11,7 +11,7 @@
 3. [동시성과 병렬성 · 1~10강](03-concurrency/README.md)
 4. [네트워크 · 1~14강 완료](04-network/README.md)
 5. [Node.js 런타임 · 1강 이론 완료](05-nodejs-runtime/README.md)
-6. 자료구조와 알고리즘
+6. [자료구조와 알고리즘 · 1~4강 완료, 5강 진행 중](06-data-structures/README.md)
 7. 데이터베이스
 8. 성능 공학
 9. 소프트웨어 아키텍처
@@ -65,4 +65,8 @@
 
 ## Node.js 런타임 · 1강 이론 완료
 
-[1강 · DB 요청 100건으로 보는 비동기 처리](05-nodejs-runtime/part-1-runtime/README.md) · 다음 순서는 직접 구현, 실험, 결과 분석, 면접 질문이다.
+[1강 · DB 요청 100건으로 보는 비동기 처리](05-nodejs-runtime/part-1-runtime/README.md) · [종합 문제 10개와 복습](05-nodejs-runtime/review.md)
+
+## 자료구조와 알고리즘 · 5강 진행 중
+
+[강의별 목차](06-data-structures/README.md) · [현재 위치 — AVL 트리는 누가 균형을 맞출까?](06-data-structures/part-5-balanced-trees/README.md)
