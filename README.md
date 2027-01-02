@@ -11,7 +11,7 @@
 3. [동시성과 병렬성 · 1~10강](03-concurrency/README.md)
 4. [네트워크 · 1~14강 완료](04-network/README.md)
 5. [Node.js 런타임 · 1강 이론 완료](05-nodejs-runtime/README.md)
-6. [자료구조와 알고리즘 · 1~7강 이론 완료, 종합 복습 중](06-data-structures/README.md)
+6. [자료구조와 알고리즘 · 1~7강 이론 완료, 종합 복습 10문제 완료](06-data-structures/README.md)
 7. 데이터베이스
 8. 성능 공학
 9. 소프트웨어 아키텍처
@@ -67,6 +67,6 @@
 
 [1강 · DB 요청 100건으로 보는 비동기 처리](05-nodejs-runtime/part-1-runtime/README.md) · [종합 문제 10개와 복습](05-nodejs-runtime/review.md)
 
-## 자료구조와 알고리즘 · 1~7강 이론 완료, 종합 복습 중
+## 자료구조와 알고리즘 · 1~7강 이론 완료, 종합 복습 10문제 완료
 
-[강의별 목차](06-data-structures/README.md) · [5강 균형 트리와 DB 인덱스](06-data-structures/part-5-balanced-trees/README.md) · [6강 그래프와 최단 경로](06-data-structures/part-6-graph/README.md) · [7강 정렬 알고리즘](06-data-structures/part-7-sorting/README.md) · [종합 복습 1번](06-data-structures/review.md)
+[강의별 목차](06-data-structures/README.md) · [5강 균형 트리와 DB 인덱스](06-data-structures/part-5-balanced-trees/README.md) · [6강 그래프와 최단 경로](06-data-structures/part-6-graph/README.md) · [7강 정렬 알고리즘](06-data-structures/part-7-sorting/README.md) · [종합 복습](06-data-structures/review.md)
